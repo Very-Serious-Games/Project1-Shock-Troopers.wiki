@@ -14,15 +14,15 @@ description with a screenshot.
 
 * [Home](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/home)
 
-* [Art](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/art)
-
-* [Audio](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/audio)
+* [General Analysis](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/general_analysis)
 
 * [Design](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/design)
 
-* [General Analysis](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/general_analysis)
-
 * [UI](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/UI)
+
+* [Audio](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/audio)
+
+* [Art](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/art)
 
 ## Team photo
 
