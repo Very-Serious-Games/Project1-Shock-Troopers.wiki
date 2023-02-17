@@ -12,5 +12,12 @@ description with a screenshot.
 
 ## Index
 
+[Home](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/home)
+[Art](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/art)
+[Audio](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/audio)
+[Design](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/design)
+[General Analysis](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/general_analysis)
+[UI](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/UI)
+
 ## Team photo
 
