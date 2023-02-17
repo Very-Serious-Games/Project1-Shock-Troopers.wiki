@@ -5,10 +5,10 @@ description with a screenshot.
 
 ## Members
 - [@mdoradom](https://github.com/mdoradom) - Mario Dorado Martínez - rol
-- [@miquelAR-GD](github.com/miquelAR-GD) - Miquel Andres Rodriguez (UI)
-- [@apb8](github.com/apb8) - Alexia Palacin Bargalló (Art)
-- [@martagnarta](github.com/martagnarta) - Marta Jover Valero (Audio)
-- [@nsortsauquillo](github.com/nsortsauquillo) - Nicolás Sort Sauquillo (General Analysis)
+- [@miquelAR-GD](https://github.com/miquelAR-GD) - Miquel Andres Rodriguez (UI)
+- [@apb8](https://github.com/apb8) - Alexia Palacin Bargalló (Art)
+- [@martagnarta](https://github.com/martagnarta) - Marta Jover Valero (Audio)
+- [@nsortsauquillo](https://github.com/nsortsauquillo) - Nicolás Sort Sauquillo (General Analysis)
 
 ## Index
 
