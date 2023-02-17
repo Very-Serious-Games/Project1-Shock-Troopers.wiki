@@ -26,3 +26,4 @@ description with a screenshot.
 
 ## Team photo
 
+![](https://media.istockphoto.com/id/536844320/photo/monkey.jpg?s=612x612&w=0&k=20&c=NPiSCwEu7nW3YEz1ZLJ3Qn6DLCMT4BjHAZtb1LvUWBw=)
