@@ -4,11 +4,11 @@ Shock Troopers Game Analysis
 description with a screenshot.
 
 ## Members
-- @mdoradom - Mario Dorado Martínez - rol
-- @miquelAR-GD - Miquel Andres Rodriguez (UI)
-- @apb8 - Alexia Palacin Bargalló (Art)
-- @martagnarta - Marta Jover Valero (Audio)
-- @nsortsauquillo - Nicolás Sort Sauquillo (General Analysis)
+- [@mdoradom](github.com/@mdoradom) - Mario Dorado Martínez - rol
+- [@miquelAR-GD](github.com/miquelAR-GD) - Miquel Andres Rodriguez (UI)
+- [@apb8](github.com/apb8) - Alexia Palacin Bargalló (Art)
+- [@martagnarta](github.com/martagnarta) - Marta Jover Valero (Audio)
+- [@nsortsauquillo](github.com/nsortsauquillo) - Nicolás Sort Sauquillo (General Analysis)
 
 ## Index
 
