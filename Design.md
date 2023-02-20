@@ -1,9 +1,7 @@
 ## Narrative Structure
 Description of the background storyline for the game
 
-## Analysis of each level
-
-### Characters
+## Characters
 
 **Name** | **Special Weapon** | **Image**
 -- | -- | --
@@ -16,8 +14,19 @@ Rio | Exploding Arrow | ![](https://github.com/Very-Serious-Games/Project1-Shock
 Maru | Gas Grenade | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/maru.webp)
 Big Mama | Grenade Launcher | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/big_mama.webp)
 
-difficulty, items / power-ups / enemies / bosses. Collision layout.
+## Analysis of each level
 
+### Difficulty
+
+### Items
+
+### Power-Ups 
+
+### Enemies 
+
+### Bosses
+
+### Collision Layout
 
 ## Gameplay
 
