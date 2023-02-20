@@ -5,7 +5,7 @@ Description of the background storyline for the game
 
 ### Characters
 
-Name | Special Weapon | Image
+**Name** | **Special Weapon** | **Image**
 -- | -- | --
 Jackal  | Grenade | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/jackal.webp)
 Milky | Napalm | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/milky.webp)
