@@ -7,24 +7,14 @@ Description of the background storyline for the game
 
 Name | Special Weapon | Image
 -- | -- | --
-Jackal  | Grenade | ![](https://static.wikia.nocookie.net/snk/images/6/6f/Shock_Troopers_Jackal_bio_Neo_Geo_Freak_1997_Vol.11_-_nov_%28JAPAN%29IMG_0000_%2814%29.jpg/revision/latest?cb=20190903060057)
-Milky | Napalm | 
-Loki | Explosive Shell | 
-Southern Cross | Boomerang | 
-Marie Bee | Rocket Launcher | 
-Rio | Exploding Arrow | 
-Maru | Gas Grenade | 
-Big Mama | Grenade Launcher | 
-
-
-* - 
-* Milky - Special Weapon: Napalm
-* Loki - Special Weapon: Explosive Shell
-* Southern Cross - Special Weapon: Boomerang
-* Marie Bee - Special Weapon: Rocket Launcher
-* Rio - Special Weapon: Exploding Arrow
-* Maru - Special Weapon: Gas Grenade
-* Big Mama - Special Weapon: Grenade Launcher
+Jackal  | Grenade | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/jackal.webp)
+Milky | Napalm | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/milky.webp)
+Loki | Explosive Shell | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/loki.webp)
+Southern Cross | Boomerang | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/southern_cross.webp)
+Marie Bee | Rocket Launcher | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/marie_bee.webp)
+Rio | Exploding Arrow | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/rio.webp)
+Maru | Gas Grenade | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/maru.webp)
+Big Mama | Grenade Launcher | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/big_mama.webp)
 
 difficulty, items / power-ups / enemies / bosses. Collision layout.
 
