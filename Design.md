@@ -1,5 +1,5 @@
 ## Narrative Structure
-Description of the background storyline for the game
+The Bloody Scorpions terrorist group have kidnapped a scientist George Diamond and his granddaughter Cecilia Diamond in order to gain the powerful drug, Alpha-301, which converts normal people into superhuman soldiers. A special team composed of eight soldiers from different countries must fight through their ranks in order to get to their leader and save the scientist's granddaughter and the world.
 
 ## Characters
 
