@@ -49,4 +49,4 @@ The control scheme for Shock Troopers, varies slightly between different version
 
 - **Start button:** The Start button is used to begin the game or pause the action during gameplay.
 
-![]()
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/controllers/neo_geo_controller.png)
