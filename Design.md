@@ -1,5 +1,6 @@
 ## Narrative Structure
-The Bloody Scorpions terrorist group have kidnapped a scientist George Diamond and his granddaughter Cecilia Diamond in order to gain the powerful drug, Alpha-301, which converts normal people into superhuman soldiers. A special team composed of eight soldiers from different countries must fight through their ranks in order to get to their leader and save the scientist's granddaughter and the world.
+
+The terrorist organization known as the Bloody Scorpions has taken George Diamond, a renowned scientist, and his granddaughter Cecilia Diamond hostage. Their motive is to obtain the highly potent drug, Alpha-301, which has the ability to transform ordinary individuals into superhuman soldiers. To rescue the captives and prevent the drug from falling into the wrong hands, a team of eight soldiers from various nations must penetrate the enemy stronghold and neutralize their leader.
 
 ## Characters
 
