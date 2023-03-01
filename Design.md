@@ -35,4 +35,18 @@ Describe the mechanics of how the player actually plays the game. What rules doe
 
 ## Controls
 
-Describe the user controls and how these relate to user actions (keyboard/mouse/gamepad)
+The control scheme for Shock Troopers, varies slightly between different versions and platforms. Here is a general overview of the controls for the original arcade game:
+
+Joystick: The joystick is used to move your character around the screen in eight directions.
+
+A button: The A button is used to fire your character's primary weapon.
+
+B button: The B button is used to fire your character's secondary weapon, such as a grenade or rocket launcher.
+
+C button: The C button is used to perform a melee attack, which can be used to knock out enemies at close range.
+
+D button: The D button is used to activate your character's special attack. Each character has a unique special attack that can deal significant damage to enemies or clear large areas of the screen.
+
+Start button: The Start button is used to begin the game or pause the action during gameplay.
+
+![]()
