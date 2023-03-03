@@ -41,9 +41,11 @@ Each route offers different gameplay experiences, enemies, and obstacles, adding
 
 ## Gameplay
 
-
+// TODO
 
 ## Analysis of each level
+
+// TODO explicar diferentes stages de la ruta de montaña
 
 We will be analyzing and recreating the Mountain Route.
 
@@ -82,6 +84,8 @@ The weapons are often more powerful than the player's default weapon, but have a
 
 ### Enemies
 
+// TODO poner fotos enemigos
+
 list of all the enemies that can be found in Shock Troopers:
 
 - **Infantry soldiers:** These are the most common enemies in the game. They are armed with rifles and grenades and can appear in large numbers.
@@ -102,7 +106,7 @@ list of all the enemies that can be found in Shock Troopers:
 
 ### Bosses
 
-<img src="https://i.imgur.com/rNwvaAG.gif"/>
+// TODO poner fotos boses
 
 | Boss | Image |
 |---|---|
