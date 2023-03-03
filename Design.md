@@ -51,12 +51,47 @@ We will be analyzing and recreating the Mountain Route.
 
 ### Items
 
+
+
 ### Power-Ups
 
+Throughout each level, players can collect power-ups such as health kits, extra lives, and special weapons. Special weapons include grenades, flamethrowers, and rocket launchers, among others. These weapons are often more powerful than the player's default weapon, but have a limited supply of ammunition.
 
-### Enemies 
+FOTO DE LOS POWER UPS
+
+### Enemies
+
+list of all the enemies that can be found in Shock Troopers:
+
+- **Infantry soldiers:** These are the most common enemies in the game. They are armed with rifles and grenades and can appear in large numbers.
+
+- **Machine gunners:** These enemies are equipped with heavy machine guns and can deal a lot of damage quickly.
+
+- **Grenadiers:** These enemies throw grenades from a distance and can be difficult to avoid.
+
+- **Flamethrower soldiers:** These enemies use flamethrowers to attack the player and can deal heavy damage if the player is caught in the flames.
+
+- **Rocket soldiers:** These enemies fire rockets at the player from a distance and can deal massive damage if they hit.
+
+- **Tanks:** These are heavily-armored vehicles that can fire powerful shells and are difficult to destroy.
+
+- **Helicopters:** These flying enemies can fire missiles and machine guns and can be hard to hit.
+
+- **Mechs:** These are large, heavily-armored robots that can fire rockets and machine guns.
 
 ### Bosses
+
+- **Jungle level boss:** This is a heavily-armored helicopter with multiple gun turrets that can fire missiles and machine guns.
+
+- **Mountain level boss:** This is a large tank that can fire powerful shells and has a variety of attacks, including a flamethrower.
+
+- **Valley level boss:** This is a powerful mech with rocket and machine gun attacks, as well as a close-range slam attack.
+
+- **Jungle level secret boss:** This is a large, heavily-armored tank that can fire powerful shells and has a variety of other attacks.
+
+- **Mountain level secret boss:** This is a giant mechanical spider that can shoot webs and fire lasers.
+
+- **Valley level secret boss:** This is a massive flying battleship armed with a variety of weapons, including missiles and lasers.
 
 ### Collision Layout
 
