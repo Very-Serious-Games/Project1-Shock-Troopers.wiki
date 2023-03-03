@@ -104,25 +104,14 @@ list of all the enemies that can be found in Shock Troopers:
 
 | Boss | Image |
 |---|---|
-| Tank | ![]() |
-| Helicopter | ![]() |
-| Mech | ![]() |
-| Large Tank | ![]() |
-| Mechanical Spider | ![]() |
-| Flying Battleship | ![]() |
-| Commander | ![]() |
-
-- **Jungle level boss:** This is a heavily-armored helicopter with multiple gun turrets that can fire missiles and machine guns.
-
-- **Mountain level boss:** This is a large tank that can fire powerful shells and has a variety of attacks, including a flamethrower.
-
-- **Valley level boss:** This is a powerful mech with rocket and machine gun attacks, as well as a close-range slam attack.
-
-- **Jungle level secret boss:** This is a large, heavily-armored tank that can fire powerful shells and has a variety of other attacks.
-
-- **Mountain level secret boss:** This is a giant mechanical spider that can shoot webs and fire lasers.
-
-- **Valley level secret boss:** This is a massive flying battleship armed with a variety of weapons, including missiles and lasers.
+| Tank 1 | ![](https://imgur.com/rNwvaAG) |
+| Tank 2 | ![](https://imgur.com/KWs8D9J) |
+| Tank 3 | ![](https://imgur.com/llgy19m) |
+| Helicopter | ![](https://imgur.com/OyOTQ8T) |
+| Bulldozer | ![](https://imgur.com/EGVbJlW) |
+| Flying Battleship | ![](https://imgur.com/CjhdCla) |
+| APC | ![](https://imgur.com/WkGWV2d) |
+| Commander | ![](https://imgur.com/f7PoetG) |
 
 ## Controls
 
