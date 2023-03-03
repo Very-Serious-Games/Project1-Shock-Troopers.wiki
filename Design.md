@@ -47,11 +47,17 @@ Each route offers different gameplay experiences, enemies, and obstacles, adding
 
 We will be analyzing and recreating the Mountain Route.
 
-### Difficulty
+### Stage 1
 
-### Items
+### Stage 2
 
+### Stage 3
 
+### Stage 4
+
+### Stage 5
+
+### Final Stage
 
 ### Power-Ups
 
@@ -95,6 +101,16 @@ list of all the enemies that can be found in Shock Troopers:
 - **Mechs:** These are large, heavily-armored robots that can fire rockets and machine guns.
 
 ### Bosses
+
+| Boss | Image |
+|---|---|
+| Tank | ![]() |
+| Helicopter | ![]() |
+| Mech | ![]() |
+| Large Tank | ![]() |
+| Mechanical Spider | ![]() |
+| Flying Battleship | ![]() |
+| Commander | ![]() |
 
 - **Jungle level boss:** This is a heavily-armored helicopter with multiple gun turrets that can fire missiles and machine guns.
 
