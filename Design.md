@@ -102,9 +102,11 @@ list of all the enemies that can be found in Shock Troopers:
 
 ### Bosses
 
+![](https://i.imgur.com/rNwvaAG.gif)
+
 | Boss | Image |
 |---|---|
-| Tank 1 | ![](https://i.imgur.com/rNwvaAG.gif) |
+| Tank 1 |  |
 | Tank 2 | ![](https://imgur.com/KWs8D9J) |
 | Tank 3 | ![](https://imgur.com/llgy19m) |
 | Helicopter | ![](https://imgur.com/OyOTQ8T) |
