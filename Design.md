@@ -111,6 +111,8 @@ list of all the enemies that can be found in Shock Troopers:
 
 The control scheme for Shock Troopers, varies slightly between different versions and platforms. Here is a general overview of the controls for the original arcade game:
 
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/screens/controlls.png)
+
 - **Joystick:** The joystick is used to move your character around the screen in eight directions.
 
 - **A button:** The A button is used to fire your character's primary weapon.
@@ -124,5 +126,3 @@ The control scheme for Shock Troopers, varies slightly between different version
 - **Start button:** The Start button is used to begin the game or pause the action during gameplay.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/controllers/neo_geo_controller.png)
-
-FOTO DEL TUTORIAL CON CONTROLES
