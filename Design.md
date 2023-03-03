@@ -15,7 +15,37 @@ Rio | Exploding Arrow | ![](https://github.com/Very-Serious-Games/Project1-Shock
 Maru | Gas Grenade | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/maru.webp)
 Big Mama | Grenade Launcher | ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/characters/big_mama.webp)
 
+## Game Mode Selection
+
+At the beginning of each session, players choose whether to go through the game in one of two modes, **"Lonely Wolf"** or **"Team Battle"**. In "Lonely Wolf", you control one character throughout the game, while "Team Battle" lets you pick a band of three soldiers through their missions, switching between them on-the-fly.
+
+Opting to play solo grants the player an increased starting life total, whereas opting to play in a team offers a greater range of special weapons and a higher starting total of lives (ten per character for three characters, as opposed to twenty lives for a single character).
+
+FOTO DEL SELECTOR DE MODO
+
+## Route Selection
+
+In Shock Troopers, there are three possible routes the player can choose from at the start of each session, each leading to a different set of stages:
+
+- **Mountain Route:** This route includes stages set in a jungle, a snowy mountain, a canyon, a fortress, and a waterfall.
+
+- **Valley Route:** This route includes stages set in a jungle, a canyon, a city, a factory, and a volcano.
+
+- **Jungle Route:** This route includes stages set in a jungle, a valley, a desert, a fortress, and a waterfall.
+
+FOTO DEL SELECTOR DE RUTA
+
+After completing Stage 5, the player will encounterthe final stage of the game, the Military Base.
+
+Each route offers different gameplay experiences, enemies, and obstacles, adding to the replayability of the game. It is up to the player to decide which route to take based on their skill level, preference, and desire for variety in gameplay.
+
+## Gameplay
+
+
+
 ## Analysis of each level
+
+We will be analyzing and recreating the Mountain Route.
 
 ### Difficulty
 
@@ -28,8 +58,6 @@ Big Mama | Grenade Launcher | ![](https://github.com/Very-Serious-Games/Project1
 ### Bosses
 
 ### Collision Layout
-
-## Gameplay
 
 Describe the mechanics of how the player actually plays the game. What rules does the game implement? What objects need to be defined, what events need to be raised, and what actions are fired for each event? It may be useful to break the objects down into subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller objects etc.
 
@@ -50,3 +78,5 @@ The control scheme for Shock Troopers, varies slightly between different version
 - **Start button:** The Start button is used to begin the game or pause the action during gameplay.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/controllers/neo_geo_controller.png)
+
+FOTO DEL TUTORIAL CON CONTROLES
