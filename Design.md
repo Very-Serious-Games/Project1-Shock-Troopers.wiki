@@ -102,18 +102,18 @@ list of all the enemies that can be found in Shock Troopers:
 
 ### Bosses
 
-![](https://i.imgur.com/rNwvaAG.gif)
+<img src="https://i.imgur.com/rNwvaAG.gif"/>
 
 | Boss | Image |
 |---|---|
-| Tank 1 |  |
-| Tank 2 | ![](https://imgur.com/KWs8D9J) |
-| Tank 3 | ![](https://imgur.com/llgy19m) |
-| Helicopter | ![](https://imgur.com/OyOTQ8T) |
-| Bulldozer | ![](https://imgur.com/EGVbJlW) |
-| Flying Battleship | ![](https://imgur.com/CjhdCla) |
-| APC | ![](https://imgur.com/WkGWV2d) |
-| Commander | ![](https://imgur.com/f7PoetG) |
+| Tank 1 | ![]() |
+| Tank 2 | ![]() |
+| Tank 3 | ![]() |
+| Helicopter | ![]() |
+| Bulldozer | ![]() |
+| Flying Battleship | ![]() |
+| APC | ![]() |
+| Commander | ![]() |
 
 ## Controls
 
