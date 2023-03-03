@@ -55,7 +55,21 @@ We will be analyzing and recreating the Mountain Route.
 
 ### Power-Ups
 
-Throughout each level, players can collect power-ups such as health kits, extra lives, and special weapons. Special weapons include grenades, flamethrowers, and rocket launchers, among others. These weapons are often more powerful than the player's default weapon, but have a limited supply of ammunition.
+Throughout each level, players can collect differents power-ups. 
+
+- **Weapon Power-Up:** These power-ups increase the power and effectiveness of the player's weapon, making it easier to take out enemies.
+
+- **Super Grenade:** This power-up gives the player a powerful, limited-use grenade that can deal heavy damage to enemies.
+
+- **Bomb:** This power-up unleashes a powerful explosion that can take out a large number of enemies at once.
+
+- **Special Weapon:** This power-up gives the player access to a powerful, limited-use special weapon, such as a rocket launcher or flamethrower.
+
+- **Armor:** This power-up provides the player with additional protection against enemy attacks.
+
+- **Health Pack:** This power-up restores a portion of the player's health, allowing them to survive longer in battle.
+
+The weapons are often more powerful than the player's default weapon, but have a limited supply of ammunition.
 
 FOTO DE LOS POWER UPS
 
@@ -92,10 +106,6 @@ list of all the enemies that can be found in Shock Troopers:
 - **Mountain level secret boss:** This is a giant mechanical spider that can shoot webs and fire lasers.
 
 - **Valley level secret boss:** This is a massive flying battleship armed with a variety of weapons, including missiles and lasers.
-
-### Collision Layout
-
-Describe the mechanics of how the player actually plays the game. What rules does the game implement? What objects need to be defined, what events need to be raised, and what actions are fired for each event? It may be useful to break the objects down into subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller objects etc.
 
 ## Controls
 
