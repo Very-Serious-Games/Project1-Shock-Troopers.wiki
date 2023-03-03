@@ -71,7 +71,7 @@ Throughout each level, players can collect differents power-ups.
 
 The weapons are often more powerful than the player's default weapon, but have a limited supply of ammunition.
 
-FOTO DE LOS POWER UPS
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/sprites/items/Neo%20Geo%20NGCD%20-%20Shock%20Troopers%20-%20Items.png)
 
 ### Enemies
 
