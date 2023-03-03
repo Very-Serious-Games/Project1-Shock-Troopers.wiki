@@ -21,7 +21,7 @@ At the beginning of each session, players choose whether to go through the game 
 
 Opting to play solo grants the player an increased starting life total, whereas opting to play in a team offers a greater range of special weapons and a higher starting total of lives (ten per character for three characters, as opposed to twenty lives for a single character).
 
-FOTO DEL SELECTOR DE MODO
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/screens/character_selector.png)
 
 ## Route Selection
 
@@ -33,7 +33,7 @@ In Shock Troopers, there are three possible routes the player can choose from at
 
 - **Jungle Route:** This route includes stages set in a jungle, a valley, a desert, a fortress, and a waterfall.
 
-FOTO DEL SELECTOR DE RUTA
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/screens/route_selector.png)
 
 After completing Stage 5, the player will encounterthe final stage of the game, the Military Base.
 
