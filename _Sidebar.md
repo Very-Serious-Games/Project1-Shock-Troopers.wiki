@@ -1,1 +1,13 @@
-![](https://media.tenor.com/uDXN9Sje-A0AAAAd/skeleton-spinning.gif)
+## Index
+
+* [Home](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/home)
+
+* [General Analysis](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/general_analysis)
+
+* [Design](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/design)
+
+* [UI](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/UI)
+
+* [Audio](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/audio)
+
+* [Art](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/art)
