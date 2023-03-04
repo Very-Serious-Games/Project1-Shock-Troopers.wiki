@@ -41,11 +41,9 @@ Each route offers different gameplay experiences, enemies, and obstacles, adding
 
 ## Gameplay
 
-// TODO
+The gameplay in Shock Troopers is divided into stages, each of which is filled with hordes of enemies, obstacles, and hazards. The player's goal is to reach the end of each stage, defeat the boss, and progress to the next level.
 
 ## Analysis of each level
-
-// TODO explicar diferentes stages de la ruta de montaña
 
 We will be analyzing and recreating the Mountain Route.
 
@@ -71,7 +69,7 @@ In this stage, we appear in a meadow, in which we will have to advance fighting 
 
 ### Final Stage
 
-
+In the last stage (which is the same for all routes), we have to enter the enemy fortress, making our way through many enemies, vehicles, traps... If we manage to advance far enough, we will meet the main villain of the game, the commander, who has kidnapped Cecilia Diamond. The final boss will try to escape by plane, but the player will chase him on a motorbike and jump on the plane. Once on the roof of the vehicle, the player will have to fight his way through a multitude of flying enemies and turrets until he reaches the commander. Once we defeat the final boss, the game will be over.
 
 ### Power-Ups
 
