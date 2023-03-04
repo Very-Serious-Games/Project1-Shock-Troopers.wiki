@@ -51,15 +51,27 @@ We will be analyzing and recreating the Mountain Route.
 
 ### Stage 1
 
+The first stage of the mountain route is a desertic valley, where you will have to fight plenty of enemies, dodge traps, fight against vehicles and defeat the armored tank boss.
+
 ### Stage 2
+
+After finishing off the armored tank, we appear in the back of a military truck, from which we will have to fight against a multitude of enemies. Immediately afterwards, we get off the truck and climb a mountain while we finish off the opponents that appear on the ledges. Once we have climbed the mountain, we will reach a rope suspended in the air, through which we will cross the valley. When we reach the end of the rope, we will have to fight the boss helicopter
 
 ### Stage 3
 
+In the third stage, you have to make your way through a volcano, killing multiple enemies. As we progress through the stage, we will arrive at the entrance of a military complex, in which we will have to fight against more enemies and the bulldozer boss.
+
 ### Stage 4
+
+We appear on a snowmobile, in which we will have to read lines of dialogue between the characters. Once we regain control, we have to advance through a snowy mountainous terrain, killing multiple enemies, vehicles, turrets, and surveillance posts. At the end of the stage, we will fight against a helicopter boss.
 
 ### Stage 5
 
+In this stage, we appear in a meadow, in which we will have to advance fighting enemies and dodging bombs dropped from an airplane. As we continue advancing in the stage, we end up entering a military base, which we find many enemies and another boss, an armored tank.
+
 ### Final Stage
+
+
 
 ### Power-Ups
 
