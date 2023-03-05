@@ -18,7 +18,7 @@ Once a level is selected, the game starts. When the game is over, the player see
 
 ### The in-game UI is divided into 8 sections:
 
--**Top-left corner:** Displays information about Player 1, such as the number of points and the character they are playing as. 
+- **Top-left corner:** Displays information about Player 1, such as the number of points and the character they are playing as. 
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/UIP1.png)
 
@@ -30,31 +30,31 @@ If Player 1 dies, a countdown appears asking if they want to continue playing, a
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloCorto.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloCorto2.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloLargo.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCorto.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortoGafas.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortoRubio.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortp.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloLargo.png)
 
 
--**Top-center:** Displays the game timer. When the timer reaches zero, the player dies.
+- **Top-center:** Displays the game timer. When the timer reaches zero, the player dies.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/TimeInGame.png)
 
 
--**Top-right corner:** Displays the same information as the left side of the screen, but for Player 2. If there is no Player 2, a message appears indicating this.
+- **Top-right corner:** Displays the same information as the left side of the screen, but for Player 2. If there is no Player 2, a message appears indicating this.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/PressToStartP2.png)
 
--**Center-left:** Displays Player 1's life bar, which shows the remaining HP in yellow.
+- **Center-left:** Displays Player 1's life bar, which shows the remaining HP in yellow.
 
  ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Vida.png)
 
--**Center-center:** Displays messages related to the start and completion of a stage.
+- **Center-center:** Displays messages related to the start and completion of a stage.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/StageClear.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/StageStart1.png)
 
--**Center-right:** Displays Player 2's life bar.
+- **Center-right:** Displays Player 2's life bar.
 
--**Bottom-left:** Displays information about Player 1's abilities, the weapon they are currently using, and their remaining credits.
+- **Bottom-left:** Displays information about Player 1's abilities, the weapon they are currently using, and their remaining credits.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/sprites/weapons/Neo%20Geo%20NGCD%20-%20Shock%20Troopers%20-%20Guns.png)  ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Habilidades.png)
 
 
--**Bottom-right:** Displays information about Player 2's abilities, the weapon they are currently using, and their remaining credits.
+- **Bottom-right:** Displays information about Player 2's abilities, the weapon they are currently using, and their remaining credits.
 
 Overall, the Shock Troopers UI is simple and straightforward, with all necessary information easily visible during gameplay.
 
