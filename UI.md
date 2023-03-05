@@ -1,25 +1,29 @@
-- Workflow of menus: intro, high scores, end game, etc.
+# Workflow of menus: intro, high scores, end game, etc.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Flow.png)
 
-- HUD Analysis: each area of the in-game UI explained.
+# HUD Analysis: each area of the in-game UI explained.
 
-The game's UI (User Interface) is designed to be simple and intuitive, with a focus on conveying important information to the player in a clear and concise manner. Here's an analysis of the UI elements in Shock Troopers:
+ The in-game UI is divided into 7 ways. 
+   -Top-Left corner:
+We can see the information that the game provides about Player 1, the number of points, an icon of what character you are playing as, and in case Player 1 dies, we can find a countdown asking if we want to continue and if so, what play mode do the player want to continue (Lonely or Team), and what character does the player want to continue with.
 
-Title Screen: The title screen displays the game's logo and a menu with options to start the game, view the high scores, and adjust the game settings.
+   -Top-Center:
+We find the timer of the game, when the timer get's to 0, the player dies.
 
-Character Select Screen: Once the game is started, the player is taken to the character select screen. The screen displays all the playable characters in the game, each with their own unique attributes and abilities. The player can select their character by moving the cursor using the joystick and pressing the A button to confirm.
+   -Top-Right corner:
+We can see the same information as in the left side of the screen, but with player 2.
 
-Health and Lives: The player's health and lives are displayed at the top of the screen. The health bar shows the player's current health level, while the lives counter displays the number of lives remaining. The health and lives are represented by icons that are easy to understand.
+   -Center-Left:
+In this screen zone we locate the Player 1 life bar, that indicates the remaning HP of the player with a yellow color.
 
-Weapon and Item Indicators: The player's current weapon and item are displayed on the bottom left of the screen. The weapon indicator displays the name of the weapon the player is currently using, while the item indicator displays the name of the item the player is carrying. These indicators help the player keep track of their equipment during gameplay.
+   -Center-Right:
+In this screen zone we locate the Player 2 life bar.
+  
+   -Bottom-Left:
+This zone of the screen is reserved for the ability of the Player 1, the weapon that it's currenly using and his remaning credits.
 
-Score: The player's score is displayed at the top right of the screen. The score increases as the player defeats enemies and completes levels. The score is an important element in the game, as it determines the player's rank at the end of the game.
+   -Bottom-Right:
+This zone of the screen is reserved for the ability of the Player 2, the weapon that it's currenly using and his remaning credits.
 
-Level Map: The level map is displayed on the bottom right of the screen. The map shows the layout of the level, as well as the location of the player and the enemies. The map helps the player navigate through the level and avoid traps and obstacles.
-
-Dialog Boxes: Dialog boxes appear throughout the game to provide information to the player. The dialog boxes are usually triggered by interacting with objects or characters in the game. The text in the dialog boxes is displayed in a clear and readable font, and the boxes are designed to be unobtrusive.
-
-Overall, the UI of Shock Troopers is well-designed and effective in conveying important information to the player. The UI elements are easy to understand and navigate, and they enhance the overall gameplay experience.
-
-- Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
+# Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
