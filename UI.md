@@ -1,4 +1,4 @@
-*Shock Troopers UI Analysis
+Shock Troopers UI Analysis
 ============================
 
 ## Menu Workflow
@@ -14,7 +14,7 @@ Once a level is selected, the game starts. When the game is over, the player see
 
 ## HUD Analysis
 
-##* The in-game UI is divided into 8 sections:
+### The in-game UI is divided into 8 sections:
 
 -**Top-left corner:** Displays information about Player 1, such as the number of points and the character they are playing as. 
 
