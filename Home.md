@@ -26,4 +26,4 @@ description with a screenshot.
 
 ## Team photo
 
-![](https://media.istockphoto.com/id/536844320/photo/monkey.jpg?s=612x612&w=0&k=20&c=NPiSCwEu7nW3YEz1ZLJ3Qn6DLCMT4BjHAZtb1LvUWBw=)
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/home/WhatsApp%20Image%202023-03-03%20at%2013.28.41.jpeg)
