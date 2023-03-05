@@ -4,24 +4,24 @@
 
 Here are some of the track names from the original Shock Troopers arcade game soundtrack:
 
-Start Demo
-Select Player
-Operation Explanation
-In the Jungle
-Big Boss
-Mission Complete
-Unending Challenge
-Weapons Factory
-Great Tank Rush
-Twin Assault
-The Jungle Clear
-The Boss of Weapon
-Severe Combat
-Fortress Gate
-Deadly Street
-Into the Cave
-Danger
-Battle Ship
-Huge Heavy Tank
-The End of this Mission
-Game Over
+- Start Demo
+- Select Player
+- Operation Explanation
+- In the Jungle
+- Big Boss
+- Mission Complete
+- Unending Challenge
+- Weapons Factory
+- Great Tank Rush
+- Twin Assault
+- The Jungle Clear
+- The Boss of Weapon
+- Severe Combat
+- Fortress Gate
+- Deadly Street
+- Into the Cave
+- Danger
+- Battle Ship
+- Huge Heavy Tank
+- The End of this Mission
+- Game Over
