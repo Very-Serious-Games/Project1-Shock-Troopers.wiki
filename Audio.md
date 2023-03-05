@@ -20,7 +20,7 @@ The Shock Troopers arcade game [soundtrack](https://drive.google.com/drive/folde
 - 18 Ranking
 - 19 Game Over
 
-The sound effects in Shock Troopers include various sounds that are typical of arcade-style action games. Some of this sounsd effects that can be heard during gameplay are:
+The sound effects in Shock Troopers include various sounds that are typical of arcade-style action games. Some of this sound effects can be heard during gameplay are:
 
 - **Gunfire**: The sound of different types of guns firing, including pistols, machine guns, and rocket launchers.
 - **Explosions**: Various explosion sounds occur when you destroy enemy vehicles, buildings, and other objects.
