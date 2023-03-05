@@ -36,7 +36,7 @@ The memory capacity of each ROM cartridge varied depending on the game's size, r
 
 ### Original resolution
 
-Shock Troopers originally had a resolution of 320 x 224 pixels, which was the standard resolution for many arcade games during that era.
+Shock Troopers utilized a resolution of 320x224 pixels, which was the standard for many arcade games in the late 1990s. This resolution allowed for clear and detailed visuals on the screen, which were further enhanced by the game's use of a palette of 65,536 colors. The color palette provided a wide range of hues and shades that helped bring the game's environments and characters to life. As a result, Shock Troopers was considered to be visually impressive for its time, and the combination of resolution and color palette contributed to its overall appeal.
 
 ### FPS
 
@@ -53,3 +53,24 @@ The input devices used in Shock Troopers depend on the platform in which the gam
 - On the Neo Geo AES home console, the game is played with a joystick and a four-button controller for player 1 and player 2.
 - On the Neo Geo CD home console, the game is played with a joystick and a controller featuring four face buttons and two shoulder buttons for player 1 and player 2.
 
+## History of the game
+
+Shock Troopers is a popular video game series developed by Saurus, a now-defunct Japanese video game developer.
+
+The development team at Saurus, which was founded in 1992 by former employees of SNK, another famous Japanese video game company, is credited as the original creators of Shock Troopers. With their collective experience and talent, the Saurus team was responsible for producing several beloved arcade games throughout the 1990s, such as Ironclad and the Super Sidekicks series.
+
+In addition, the first game in the Shock Troopers series was released in 1997 for the Neo Geo arcade system. The game was later ported to various home consoles, where it continued to attract a dedicated following.
+
+### History of versions
+
+The Shock Troopers series has been released on various platforms over the years. Here's a brief history of the versions:
+
+- Shock Troopers (1997) - The original game was released for the Neo Geo arcade system, followed by ports to the Neo Geo home console, the Wii Virtual Console, and the PlayStation 4 and Nintendo Switch as part of the Arcade Archives series.
+
+- Shock Troopers: 2nd Squad (1998) - The sequel to the original game was also released for the Neo Geo arcade system and later ported to the Neo Geo home console, the Wii Virtual Console, and the PlayStation 4 and Nintendo Switch as part of the Arcade Archives series.
+
+- Shock Troopers: 2nd Squad (1999) - A handheld version of Shock Troopers: 2nd Squad was released for the Neo Geo Pocket Color.
+
+- Shock Troopers: 2nd Squad (2008) - A mobile phone version of Shock Troopers: 2nd Squad was released for the i-mode and Yahoo! Keitai mobile platforms in Japan.
+
+Overall, the Shock Troopers series has had a relatively small number of releases, with only two main entries and a few ports and adaptations.
