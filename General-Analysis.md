@@ -18,7 +18,7 @@ The games listed below offer a similar gameplay experience, featuring fast-paced
 - Cuphead
 - Blazing Chrome
 - Assault Android Cactus
-- Progear.
+- Progear
 
 ### Market positioning
 
