@@ -1,70 +1,60 @@
 Shock Troopers UI Analysis
 ============================
 
-### Workflow of menus
+### Menu Workflow
 
-Shock Troopers have few menus, the starting screen, the level an character choose screen and that's it.
-Next, we find a navigation flow in this menu.
+Shock Troopers has a simple menu system with only a few screens: the starting screen, the character selection screen, and the level selection screen. Once the player inserts a coin and presses start, the game automatically transitions to the tutorial, followed by the character and game mode selection screen. After selecting the character, the game takes the player to the route select menu, where they can choose the level they want to play. 
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Flow.png)
 
-Wile the player does not start the game, Shock Troopers plays and idle animation.
-As we can see, once the player insert a coin, and press start, the game automaticaly goes to the tutorial, and then to de character and game mode selection screen. Once the player has selected the character, the game goes to the route select menu, from there once the player had selectet witch level he wants to play, the game starts.
-
-Once the game ended, we can see the credits, the end screen and finaly the game over screen.
+Once a level is selected, the game starts. When the game is over, the player sees the credits, end screen, and game over screen.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/FlowEnd.png)
 
 ============================
 ### HUD Analysis
 
- The in-game UI is divided into 7 ways. 
-   -Top-Left corner:
-We can see the information that the game provides about Player 1, the number of points, an icon of what character you are playing as.
+## The in-game UI is divided into 8 sections:
+
+-**Top-left corner:** Displays information about Player 1, such as the number of points and the character they are playing as. 
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/UIP1.png)
 
-In case Player 1 dies, we can find a countdown asking if we want to continue and if so, 
-what play mode do the player want to continue (Lonely or Team), 
+If Player 1 dies, a countdown appears asking if they want to continue playing, and if so, in what game mode and with which character.
 
-![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/PlayModeInGamepng.png)
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/UIP1.png)
 
-and what character does the player want to continue with.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloCorto.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloCorto2.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloLargo.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCorto.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortoGafas.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortoRubio.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortp.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloLargo.png)
 
-   -Top-Center:
-We find the timer of the game, when the timer get's to 0, the player dies.
+
+-**Top-center:** Displays the game timer. When the timer reaches zero, the player dies.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/TimeInGame.png)
 
-   -Top-Right corner:
-We can see the same information as in the left side of the screen, but with player 2. The imatge shows the text that shows up when there is no player 2.
+
+-**Top-right corner:** Displays the same information as the left side of the screen, but for Player 2. If there is no Player 2, a message appears indicating this.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/PressToStartP2.png)
 
-
-   -Center-Left:
-In this screen zone we locate the Player 1 life bar, that indicates the remaning HP of the player with a yellow color. 
+-**Center-left:** Displays Player 1's life bar, which shows the remaining HP in yellow.
 
  ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Vida.png)
 
-   -Center-Center
-In this zone, will apear the start/clear of stage messages.
+-**Center-center:** Displays messages related to the start and completion of a stage.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/StageClear.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/StageStart1.png)
 
-   -Center-Right:
-In this screen zone we locate the Player 2 life bar.
-  
-   -Bottom-Left:
-This zone of the screen is reserved for the ability of the Player 1, the weapon that it's currenly using and his remaning credits.
+-**Center-right:** Displays Player 2's life bar.
+
+-**Bottom-left:** Displays information about Player 1's abilities, the weapon they are currently using, and their remaining credits.
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/design/sprites/weapons/Neo%20Geo%20NGCD%20-%20Shock%20Troopers%20-%20Guns.png)  ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Habilidades.png)
 
-   -Bottom-Right:
-This zone of the screen is reserved for the ability of the Player 2, the weapon that it's currenly using and his remaning credits.
 
+-**Bottom-right:** Displays information about Player 2's abilities, the weapon they are currently using, and their remaining credits.
+
+Overall, the Shock Troopers UI is simple and straightforward, with all necessary information easily visible during gameplay.
 
 ============================
 ### Spritesheet
