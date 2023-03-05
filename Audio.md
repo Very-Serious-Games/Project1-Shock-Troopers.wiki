@@ -25,3 +25,14 @@ Here are some of the track names from the original Shock Troopers arcade game so
 - Huge Heavy Tank
 - The End of this Mission
 - Game Over
+
+The sound effects in Shock Troopers include various sounds that are typical of arcade-style action games. Some examples of sound effects you may hear during gameplay include:
+
+- Gunfire: The sound of different types of guns firing, including pistols, machine guns, and rocket launchers.
+- Explosions: Various explosion sounds occur when you destroy enemy vehicles, buildings, and other objects.
+- Melee attacks: The sound of punches, kicks, and other physical attacks made by the player's characters and the enemies.
+- Power-ups: When you pick up power-ups such as health, weapons, and other items, there are unique sound effects that play.
+- Enemy voices: The enemies in the game often have unique voices and phrases that play when they attack or are defeated.
+- Environmental sounds: There are various ambient sound effects that play in different levels, such as wind, water, and other background noises.
+
+Overall, the sound effects in Shock Troopers add to the excitement and intensity of the game, helping to immerse the player in the action.
