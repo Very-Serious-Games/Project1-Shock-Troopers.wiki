@@ -25,20 +25,34 @@ We can see the information that the game provides about Player 1, the number of 
 
 In case Player 1 dies, we can find a countdown asking if we want to continue and if so, 
 what play mode do the player want to continue (Lonely or Team), 
+
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/PlayModeInGamepng.png)
 
 and what character does the player want to continue with.
 
-|![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloCorto.png)|![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloCorto2.png)|![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloLargo.png)|![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCorto.png)|![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortoGafas.png)|![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortoRubio.png)|![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortp.png)|![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloLargo.png)|
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloCorto.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloCorto2.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloLargo.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCorto.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortoGafas.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortoRubio.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortp.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloLargo.png)
 
    -Top-Center:
 We find the timer of the game, when the timer get's to 0, the player dies.
 
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/TimeInGame.png)
+
    -Top-Right corner:
-We can see the same information as in the left side of the screen, but with player 2.
+We can see the same information as in the left side of the screen, but with player 2. The imatge shows the text that shows up when there is no player 2.
+
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/PressToStartP2.png)
+
 
    -Center-Left:
 In this screen zone we locate the Player 1 life bar, that indicates the remaning HP of the player with a yellow color.
+
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Vida.png)
+
+   -Center-Center
+In this zone, will apear the start/clear of stage messages.
+
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/StageClear.png)
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/StageStart1.png)
 
    -Center-Right:
 In this screen zone we locate the Player 2 life bar.
