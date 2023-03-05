@@ -15,6 +15,7 @@ Once the game ended, we can see the credits, the end screen and finaly the game 
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/FlowEnd.png)
 
+============================
 ### HUD Analysis
 
  The in-game UI is divided into 7 ways. 
@@ -64,5 +65,7 @@ This zone of the screen is reserved for the ability of the Player 1, the weapon 
    -Bottom-Right:
 This zone of the screen is reserved for the ability of the Player 2, the weapon that it's currenly using and his remaning credits.
 
+
+============================
 ### Spritesheet
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Neo%20Geo%20NGCD%20-%20Shock%20Troopers%20-%20Character%20Select.png)
