@@ -11,7 +11,7 @@ Once a level is selected, the game starts. When the game is over, the player see
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/FlowEnd.png)
 
-============================
+
 ### HUD Analysis
 
 ## The in-game UI is divided into 8 sections:
@@ -56,6 +56,6 @@ If Player 1 dies, a countdown appears asking if they want to continue playing, a
 
 Overall, the Shock Troopers UI is simple and straightforward, with all necessary information easily visible during gameplay.
 
-============================
+
 ### Spritesheet
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Neo%20Geo%20NGCD%20-%20Shock%20Troopers%20-%20Character%20Select.png)
