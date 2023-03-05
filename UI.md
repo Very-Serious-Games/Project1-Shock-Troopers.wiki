@@ -44,15 +44,14 @@ We can see the same information as in the left side of the screen, but with play
 
 
    -Center-Left:
-In this screen zone we locate the Player 1 life bar, that indicates the remaning HP of the player with a yellow color.
+In this screen zone we locate the Player 1 life bar, that indicates the remaning HP of the player with a yellow color. 
 
-![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Vida.png)
+ ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Vida.png)
 
    -Center-Center
 In this zone, will apear the start/clear of stage messages.
 
-![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/StageClear.png)
-![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/StageStart1.png)
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/StageClear.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/StageStart1.png)
 
    -Center-Right:
 In this screen zone we locate the Player 2 life bar.
