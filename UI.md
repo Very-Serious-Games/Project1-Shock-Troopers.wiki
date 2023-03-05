@@ -1,7 +1,7 @@
-Shock Troopers UI Analysis
+*Shock Troopers UI Analysis
 ============================
 
-### Menu Workflow
+## Menu Workflow
 
 Shock Troopers has a simple menu system with only a few screens: the starting screen, the character selection screen, and the level selection screen. Once the player inserts a coin and presses start, the game automatically transitions to the tutorial, followed by the character and game mode selection screen. After selecting the character, the game takes the player to the route select menu, where they can choose the level they want to play. 
 
@@ -12,9 +12,9 @@ Once a level is selected, the game starts. When the game is over, the player see
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/FlowEnd.png)
 
 
-### HUD Analysis
+## HUD Analysis
 
-## The in-game UI is divided into 8 sections:
+##* The in-game UI is divided into 8 sections:
 
 -**Top-left corner:** Displays information about Player 1, such as the number of points and the character they are playing as. 
 
@@ -57,5 +57,5 @@ If Player 1 dies, a countdown appears asking if they want to continue playing, a
 Overall, the Shock Troopers UI is simple and straightforward, with all necessary information easily visible during gameplay.
 
 
-### Spritesheet
+## Spritesheet
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Neo%20Geo%20NGCD%20-%20Shock%20Troopers%20-%20Character%20Select.png)
