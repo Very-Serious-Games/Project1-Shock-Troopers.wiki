@@ -3,7 +3,7 @@ Shock Troopers General Analysis
 
 ### Genre
 
-Shock Troopers is an action-packed video game in the "run and gun" or "shoot 'em up" genre, developed by SNK. In this thrilling game, players control a character who runs, jumps, and shoots their way through various levels filled with enemies and obstacles, while collecting power-ups and weapon upgrades to enhance their gameplay experience.
+Shock Troopers is a run-and-gun arcade game developed by SNK. In this thrilling game, players control a character who runs, jumps, and shoots their way through various levels filled with enemies and obstacles, while collecting power-ups and weapon upgrades to enhance their gameplay experience.
 
 ### Similar games
 
