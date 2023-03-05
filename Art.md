@@ -4,6 +4,9 @@ It has a realistic concept art, with similarities to Street Fighter at character
 It also has a large number of enemies with similar design, weapons at your disposal and trucks and tanks you will have to battle.
 When it comes to blood, Shock Troopers didn't held it back: we are able to see from amputations to even bodies exploding from bullets. That added a gore side to the video game's aesthetic.
 
+Sprite sheets: https://github.com/Apb8/Sprite-sheets-Shock-Troopers
+
+
 ## **Level Art**
 Shock Troopers did have a variety on this subject not seen often on other video games. You could start the first level from three diferent scenarios that end in the same location: mountain, jungle and valley. Each diferent route has it's own art and tileset, the game even offered closed routes by car, mountain climbing.. that have their own visual style.
 In terms of color, Shock Troopers uses a palette of greens, browns, and grays, with occasional splashes of brighter colors. While they remind a military scenario, this also helps to create an enviroment of tension and danger, as the player battles through enemy forces.
