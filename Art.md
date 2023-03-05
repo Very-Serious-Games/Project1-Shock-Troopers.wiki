@@ -4,7 +4,9 @@ It has a realistic concept art, with similarities to Street Fighter at character
 It also has a large number of enemies with similar design, weapons at your disposal and trucks and tanks you will have to battle.
 When it comes to blood, Shock Troopers didn't held it back: we are able to see from amputations to even bodies exploding from bullets. That added a gore side to the video game's aesthetic.
 
-Sprite sheets: https://github.com/Apb8/Sprite-sheets-Shock-Troopers
+![]https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/art/Vehicles/Neo%20Geo%20NGCD%20-%20Shock%20Troopers%20-%20APC%20Type%201.png
+
+All the Sprite sheets are added at the Art folder https://github.com/Very-Serious-Games/Project1-Shock-Troopers/tree/wiki/content/art
 
 
 ## **Level Art**
