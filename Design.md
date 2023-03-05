@@ -96,7 +96,7 @@ The weapons are often more powerful than the player's default weapon, but have a
 
 // TODO poner fotos enemigos
 
-list of all the enemies that can be found in Shock Troopers:
+List of all the enemies that can be found in Shock Troopers:
 
 - **Infantry soldiers:** These are the most common enemies in the game. They are armed with rifles and grenades and can appear in large numbers.
 
