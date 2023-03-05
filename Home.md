@@ -5,6 +5,8 @@ Shock Troopers is a run-and-gun arcade game developed by Saurus and originally r
 
 The game comprises eight challenging missions, with each level having a distinct objective and culminating in a boss battle. To progress through the missions, players must combat waves of enemies, including soldiers and vehicles, using an arsenal of weapons ranging from guns to grenades. Additionally, each character possesses unique special attacks that enhance the gameplay experience.
 
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/home/Shock_Troopers_arcade_flyer.jpg)
+
 ## Members
 - [@mdoradom](https://github.com/mdoradom) - Mario Dorado Martínez - (Design)
 - [@miquelAR-GD](https://github.com/miquelAR-GD) - Miquel Andres Rodriguez - (UI)
