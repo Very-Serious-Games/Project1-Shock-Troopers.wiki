@@ -1,6 +1,6 @@
-The Shock Troopers arcade game soundtrack is composed of 18 audio pieces:
+The Shock Troopers arcade game soundtrack is composed of 19 audio pieces:
 
-- 01 Start Demo
+- 01 Start Demo 
 - 02 Selection
 - 03 Tutorial
 - 04 Stage 1 
@@ -12,12 +12,13 @@ The Shock Troopers arcade game soundtrack is composed of 18 audio pieces:
 - 10 Climb 
 - 11 Last Stage
 - 12 Boss Fight
-- 13 Final Bost Fight
-- 14 Mission Complete
-- 15 Cinematic
-- 16 Final Cinematic
-- 17 Ranking
-- 18 Game Over
+- 13 Final Boss
+- 14 Final Bost Clear
+- 15 Mission Complete
+- 16 Cinematic
+- 17 Final Cinematic
+- 18 Ranking
+- 19 Game Over
 
 The sound effects in Shock Troopers include various sounds that are typical of arcade-style action games. Some of this sounsd effects that can be heard during gameplay are:
 
