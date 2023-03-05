@@ -1,6 +1,8 @@
 Shock Troopers UI Analysis
 ============================
 
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/Ingame1.png)
+
 ## Menu Workflow
 
 Shock Troopers has a simple menu system with only a few screens: the starting screen, the character selection screen, and the level selection screen. Once the player inserts a coin and presses start, the game automatically transitions to the tutorial, followed by the character and game mode selection screen. After selecting the character, the game takes the player to the route select menu, where they can choose the level they want to play. 
