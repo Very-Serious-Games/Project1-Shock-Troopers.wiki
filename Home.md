@@ -14,7 +14,7 @@ description with a screenshot.
 
 * [Home](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/home)
 
-* [General Analysis](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/general_analysis)
+* [General Analysis](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/General-Analysis)
 
 * [Design](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/wiki/design)
 
