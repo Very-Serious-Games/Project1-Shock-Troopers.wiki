@@ -24,7 +24,7 @@ Once a level is selected, the game starts. When the game is over, the player see
 
 If Player 1 dies, a countdown appears asking if they want to continue playing, and if so, in what game mode and with which character.
 
-![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/UIP1.png)
+![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/PlayModeInGamepng.png)
 
 
 ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloCorto.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloCorto2.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicaPeloLargo.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCorto.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortoGafas.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortoRubio.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloCortp.png) ![](https://github.com/Very-Serious-Games/Project1-Shock-Troopers/blob/wiki/content/ui/SelectInGameChicoPeloLargo.png)
